@@ -1,5 +1,7 @@
 # Neo Ergo Keyboard Configuration
 
+![Neo Ergo Keyboard](neo-ergo.png)
+
 This repository contains the personal keyboard configuration for the **Neo Ergo** ergonomic keyboard.
 
 ## Overview
